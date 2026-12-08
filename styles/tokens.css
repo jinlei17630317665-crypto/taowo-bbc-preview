@@ -1,0 +1,82 @@
+/* ==========================================================================
+   韬沃 BBC 多商户商城系统｜方案 A「韬沃蓝境」唯一视觉令牌真源（tokens.css）
+   色源严格提取自韬沃科技官网（www.taowokeji.cn）：
+   #0874C9 主品牌蓝 / #065CA4 悬停深蓝 / #176D63 青绿 / #AF8545 暖金 / #F2F7FF 冰蓝底
+   严格遵守 V4.1：零纯黑 #000 / 零纯灰 #808080 / 全离线可用
+   ========================================================================== */
+
+:root {
+  /* 1. 韬沃品牌主色系 */
+  --tw-primary: #0874c9;
+  --tw-primary-hover: #065ca4;
+  --tw-primary-active: #054982;
+  --tw-primary-soft: #e8f2ff;
+  --tw-primary-tint: #f2f7ff;
+  --tw-primary-ring: rgba(8, 116, 201, 0.16);
+
+  /* 2. 韬沃辅助语义色 */
+  --tw-teal: #176d63;
+  --tw-teal-soft: #edf6f3;
+  --tw-teal-border: #bfe0d8;
+
+  --tw-gold: #af8545;
+  --tw-gold-text: #845b20;
+  --tw-gold-soft: #fbf5e9;
+  --tw-gold-border: #ead5b0;
+
+  --tw-danger: #b42318;
+  --tw-danger-soft: #fef2f2;
+  --tw-danger-border: #f8cbc8;
+
+  --tw-warn: #b45309;
+  --tw-warn-soft: #fff7ed;
+
+  /* 3. 中性层级（零纯黑、零纯灰） */
+  --tw-ink: #272b2e;
+  --tw-ink-strong: #132234;
+  --tw-ink-secondary: #435365;
+  --tw-muted: #586574;
+  --tw-subtle: #748497;
+
+  --tw-canvas: #f2f7ff;
+  --tw-canvas-alt: #f7faff;
+  --tw-surface: #ffffff;
+  --tw-surface-sub: #f6f9fd;
+  --tw-surface-hover: #eef5fe;
+
+  --tw-line: #dce5f0;
+  --tw-line-strong: #c5d4e6;
+  --tw-line-subtle: #e9eff7;
+
+  /* 4. 排版与字号阶梯 */
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 34px;
+
+  /* 5. 间距与圆角（方案 A：明快通透 10/14px） */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* 6. 柔和云台阴影 */
+  --shadow-xs: 0 1px 2px rgba(19, 34, 52, 0.04);
+  --shadow-sm: 0 4px 14px rgba(19, 34, 52, 0.055);
+  --shadow-md: 0 10px 28px rgba(8, 116, 201, 0.09);
+  --shadow-lg: 0 18px 44px rgba(19, 34, 52, 0.14);
+
+  /* 7. 动效 */
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+}

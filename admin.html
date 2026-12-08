@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>经营工作台｜韬沃 BBC 多商户商城系统</title>
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/admin.css">
+  <script type="module" src="./src/pages/admin.mjs"></script>
+</head>
+<body class="admin-page">
+
+<div class="app-shell" id="adminApp" hidden>
+  <div class="mobile-nav-mask" id="mobileNavMask" hidden></div>
+  <div class="nav-rails" id="navRails">
+    <aside class="rail-primary" id="primaryRail" aria-label="一级菜单"></aside>
+    <aside class="rail-sub" id="subRail" aria-label="当前模块菜单"></aside>
+  </div>
+  <section class="workspace">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn btn-sm mobile-nav-btn" id="mobileNavToggle" aria-label="展开菜单" aria-controls="navRails" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <span>菜单</span>
+        </button>
+        <a href="./login.html" aria-label="韬沃 BBC 登录门户"><img src="./assets/taowo_logo.png" alt="韬沃科技" class="topbar-logo"></a>
+        <span class="topbar-divider" aria-hidden="true"></span>
+        <span class="portal-badge" id="currentPortal"></span>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="search-box" id="adminSearch"><span>搜索菜单 / 订单</span><kbd>Ctrl+K</kbd></button>
+        <details class="portal-menu" id="portalMenu">
+          <summary class="btn btn-sm">前往其他端</summary>
+          <nav id="portalSwitcher" aria-label="其他端入口"></nav>
+        </details>
+        <div class="user-chip"><span class="avatar-dot" aria-hidden="true">沃</span><span id="userLabel"></span></div>
+        <a href="./login.html" class="btn btn-sm" id="adminLogout">退出</a>
+      </div>
+    </header>
+    <main class="content-scroll" id="adminMain" tabindex="-1">
+      <div class="page-banner" id="pageBanner">
+        <div><h1 id="pageTitle">经营概况</h1><p id="pageSub"></p></div>
+        <nav class="view-tabs" id="viewTabs" aria-label="经营快捷入口"></nav>
+      </div>
+      <div id="viewContainer" aria-live="polite"></div>
+      <div class="footer-bar">© 2026 韬沃科技 · 沪ICP备17015232号-3 · 400-616-2108 · 上海市徐汇区桂平路555号</div>
+    </main>
+  </section>
+  <dialog class="admin-modal" id="adminModal" aria-labelledby="modalTitle"></dialog>
+  <dialog class="admin-command" id="adminCommand" aria-labelledby="commandTitle"></dialog>
+  <p class="toast" role="status" id="adminToast"></p>
+</div>
+<noscript>请启用 JavaScript 后重新打开经营工作台。</noscript>
+</body>
+</html>

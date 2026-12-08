@@ -1,0 +1,315 @@
+/* ==========================================================================
+   韬沃 BBC 多商户商城系统｜方案 A「韬沃蓝境」通用组件与基础样式（base.css）
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.55;
+  color: var(--tw-ink);
+  background: var(--tw-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--tw-primary);
+  text-decoration: none;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 通用按钮体系 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--tw-line-strong);
+  background: var(--tw-surface);
+  color: var(--tw-ink);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease-ui), border-color var(--dur-fast) var(--ease-ui), color var(--dur-fast) var(--ease-ui), transform var(--dur-fast) var(--ease-ui);
+}
+.btn:hover {
+  background: var(--tw-surface-hover);
+  border-color: var(--tw-primary);
+  color: var(--tw-primary);
+}
+.btn:focus-visible {
+  outline: 2px solid var(--tw-primary);
+  outline-offset: 2px;
+}
+.btn-primary {
+  background: var(--tw-primary);
+  border-color: var(--tw-primary);
+  color: var(--tw-surface);
+}
+.btn-primary:hover {
+  background: var(--tw-primary-hover);
+  border-color: var(--tw-primary-hover);
+  color: var(--tw-surface);
+}
+.btn-teal {
+  background: var(--tw-teal);
+  border-color: var(--tw-teal);
+  color: var(--tw-surface);
+}
+.btn-teal:hover {
+  background: #125850;
+  border-color: #125850;
+  color: var(--tw-surface);
+}
+.btn-danger-ghost {
+  background: var(--tw-danger-soft);
+  border-color: var(--tw-danger-border);
+  color: var(--tw-danger);
+}
+.btn-danger-ghost:hover {
+  background: #fee2e2;
+  border-color: var(--tw-danger);
+  color: var(--tw-danger);
+}
+.btn-sm {
+  height: 30px;
+  padding: 0 10px;
+  font-size: var(--text-xs);
+  border-radius: var(--radius-xs);
+}
+.btn-lg {
+  height: 42px;
+  padding: 0 20px;
+  font-size: var(--text-base);
+  border-radius: var(--radius-md);
+}
+
+/* 通用表单输入 */
+.input,
+.select {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--tw-line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--tw-surface);
+  color: var(--tw-ink);
+  font-size: var(--text-sm);
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+}
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: var(--tw-primary);
+  box-shadow: 0 0 0 3px var(--tw-primary-ring);
+}
+.input::placeholder {
+  color: var(--tw-subtle);
+}
+
+/* 状态标签体系 */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.badge-blue {
+  background: var(--tw-primary-soft);
+  color: var(--tw-primary-hover);
+}
+.badge-teal {
+  background: var(--tw-teal-soft);
+  color: var(--tw-teal);
+}
+.badge-gold {
+  background: var(--tw-gold-soft);
+  color: var(--tw-gold-text);
+}
+.badge-danger {
+  background: var(--tw-danger-soft);
+  color: var(--tw-danger);
+}
+.badge-neutral {
+  background: var(--tw-surface-sub);
+  color: var(--tw-muted);
+}
+
+/* 通用卡片与表格 */
+.card {
+  background: var(--tw-surface);
+  border: 1px solid var(--tw-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  min-width: 0;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+}
+table.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+table.data-table th {
+  text-align: left;
+  padding: 11px 14px;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--tw-muted);
+  background: var(--tw-surface-sub);
+  border-bottom: 1px solid var(--tw-line);
+  white-space: nowrap;
+}
+table.data-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--tw-line-subtle);
+  vertical-align: middle;
+}
+table.data-table tbody tr:hover {
+  background: var(--tw-canvas-alt);
+}
+
+/* 抽屉与轻提示 */
+.drawer-mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(19, 34, 52, 0.34);
+  backdrop-filter: blur(2px);
+  z-index: 900;
+  display: none;
+  justify-content: flex-end;
+}
+.drawer-mask.open {
+  display: flex;
+}
+.drawer-panel {
+  width: min(520px, 94vw);
+  height: 100%;
+  background: var(--tw-surface);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--tw-line);
+}
+.drawer-head {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--tw-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.drawer-body {
+  padding: 18px 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+.drawer-foot {
+  padding: 14px 20px;
+  border-top: 1px solid var(--tw-line);
+  background: var(--tw-surface-sub);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-16px);
+  background: var(--tw-ink-strong);
+  color: var(--tw-surface);
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1200;
+  transition: opacity 200ms var(--ease-ui), transform 200ms var(--ease-ui);
+}
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* 方案 A 顶栏切换器（在 4 个视觉基准页之间无缝预览） */
+.benchmark-nav {
+  background: var(--tw-ink-strong);
+  color: #dce9f9;
+  font-size: var(--text-xs);
+  padding: 0 20px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.benchmark-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+}
+.benchmark-nav a {
+  color: #bfd6f2;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  transition: background var(--dur-fast), color var(--dur-fast);
+}
+.benchmark-nav a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+.benchmark-nav a.active {
+  background: var(--tw-primary);
+  color: #ffffff;
+  font-weight: 600;
+}

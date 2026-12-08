@@ -1,0 +1,2060 @@
+{
+  "platform": [
+    {
+      "id": "overview",
+      "name": "概况",
+      "sourcePath": "/",
+      "alias": "index"
+    },
+    {
+      "id": "entity",
+      "name": "商品",
+      "children": [
+        {
+          "id": "entity.goods",
+          "name": "商品管理",
+          "children": [
+            {
+              "id": "entity.goods.goodsphysical",
+              "name": "自营商品",
+              "sourcePath": "/entity/goods/goodsphysical",
+              "alias": "goodsphysical"
+            },
+            {
+              "id": "entity.goods.goodsaudit",
+              "name": "商户商品",
+              "sourcePath": "/entity/goods/goodsaudit",
+              "alias": "goodsaudit"
+            }
+          ]
+        },
+        {
+          "id": "entity.goodsgroup",
+          "name": "商品分类",
+          "children": [
+            {
+              "id": "entity.goodsgroup.goodsmaincategory",
+              "name": "管理分类",
+              "sourcePath": "/entity/goodsgroup/goodsmaincategory",
+              "alias": "goodsmaincategory"
+            },
+            {
+              "id": "entity.goodsgroup.goodscategory",
+              "name": "销售分类",
+              "sourcePath": "/entity/goodsgroup/goodscategory",
+              "alias": "goodscategory"
+            },
+            {
+              "id": "entity.goodsgroup.itemtags",
+              "name": "商品标签",
+              "sourcePath": "/entity/goodsgroup/itemtags",
+              "alias": "itemtags"
+            }
+          ]
+        },
+        {
+          "id": "entity.goodsbase",
+          "name": "基础配置",
+          "children": [
+            {
+              "id": "entity.goodsbase.goodsattributes",
+              "name": "商品规格",
+              "sourcePath": "/entity/goodsbase/goodsattributes",
+              "alias": "goodsattributes"
+            },
+            {
+              "id": "entity.goodsbase.goodsbrand",
+              "name": "商品品牌",
+              "sourcePath": "/entity/goodsbase/goodsbrand",
+              "alias": "goodsbrand"
+            },
+            {
+              "id": "entity.goodsbase.goodsparams",
+              "name": "商品参数",
+              "sourcePath": "/entity/goodsbase/goodsparams",
+              "alias": "goodsparams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "name": "订单",
+      "children": [
+        {
+          "id": "order.entitytrade",
+          "name": "订单管理",
+          "children": [
+            {
+              "id": "order.entitytrade.tradenormalorders",
+              "name": "订单列表",
+              "sourcePath": "/order/entitytrade/tradenormalorders",
+              "alias": "tradenormalorders"
+            },
+            {
+              "id": "order.entitytrade.tradenormalshoporders",
+              "name": "自营订单",
+              "sourcePath": "/order/entitytrade/tradenormalshoporders",
+              "alias": "tradenormalshoporders"
+            },
+            {
+              "id": "order.entitytrade.normalordersupload",
+              "name": "批量发货",
+              "sourcePath": "/order/entitytrade/normalordersupload",
+              "alias": "normalordersupload"
+            }
+          ]
+        },
+        {
+          "id": "order.aftersales",
+          "name": "订单售后",
+          "children": [
+            {
+              "id": "order.aftersales.aftersaleslist",
+              "name": "售后列表",
+              "sourcePath": "/order/aftersales/aftersaleslist",
+              "alias": "aftersaleslist"
+            }
+          ]
+        },
+        {
+          "id": "order.ordersetting",
+          "name": "订单设置",
+          "children": [
+            {
+              "id": "order.ordersetting.ordersettingdetail",
+              "name": "订单设置",
+              "sourcePath": "/order/ordersetting/ordersettingdetail",
+              "alias": "ordersettingdetail"
+            },
+            {
+              "id": "order.ordersetting.tradesetting",
+              "name": "礼品包装",
+              "sourcePath": "/order/ordersetting/tradesetting",
+              "alias": "tradesetting"
+            },
+            {
+              "id": "order.ordersetting.aftersalesreason",
+              "name": "售后原因",
+              "sourcePath": "/order/ordersetting/aftersalesreason",
+              "alias": "aftersalesreason"
+            },
+            {
+              "id": "order.ordersetting.cartremind",
+              "name": "购物提醒",
+              "sourcePath": "/order/ordersetting/cartremind",
+              "alias": "cartremind"
+            },
+            {
+              "id": "order.ordersetting.goodslimit",
+              "name": "商品限购",
+              "sourcePath": "/order/ordersetting/goodslimit",
+              "alias": "goodslimit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "member",
+      "name": "会员",
+      "children": [
+        {
+          "id": "member.member",
+          "name": "会员管理",
+          "children": [
+            {
+              "id": "member.member.memberlist",
+              "name": "会员列表",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "memberlist"
+            },
+            {
+              "id": "member.member.managecustomer",
+              "name": "批量更新",
+              "sourcePath": "/member/member/managecustomer",
+              "alias": "managecustomer"
+            },
+            {
+              "id": "member.member.memberlist.2",
+              "name": "会员导出",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-export"
+            },
+            {
+              "id": "member.member.memberlist.3",
+              "name": "手动延期付费会员",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-vip-delay"
+            },
+            {
+              "id": "member.member.memberlist.4",
+              "name": "添加权益",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-add-rights"
+            },
+            {
+              "id": "member.member.memberlist.5",
+              "name": "会员信息查看",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-list-view"
+            },
+            {
+              "id": "member.member.memberlist.6",
+              "name": "群发优惠券",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-send-coupons"
+            },
+            {
+              "id": "member.member.memberlist.7",
+              "name": "群发短信",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-send-sms"
+            },
+            {
+              "id": "member.member.memberlist.8",
+              "name": "打标签",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-tag"
+            },
+            {
+              "id": "member.member.memberlist.9",
+              "name": "会员手机号修改",
+              "sourcePath": "/member/member/memberlist",
+              "alias": "member-modify-phone-number"
+            }
+          ]
+        },
+        {
+          "id": "member.card",
+          "name": "会员权益",
+          "children": [
+            {
+              "id": "member.card.managecard",
+              "name": "会员等级",
+              "sourcePath": "/member/card/managecard",
+              "alias": "managecard"
+            },
+            {
+              "id": "member.card.managecardorder",
+              "name": "付费记录",
+              "sourcePath": "/member/card/managecardorder",
+              "alias": "managecardorder"
+            },
+            {
+              "id": "member.card.pointrule",
+              "name": "积分规则",
+              "sourcePath": "/member/card/pointrule",
+              "alias": "pointrule"
+            },
+            {
+              "id": "member.card.pointoverview",
+              "name": "积分流水",
+              "sourcePath": "/member/card/pointoverview",
+              "alias": "pointoverview"
+            }
+          ]
+        },
+        {
+          "id": "member.tagsmanage",
+          "name": "标签管理",
+          "children": [
+            {
+              "id": "member.tagsmanage.customertags",
+              "name": "客户标签",
+              "sourcePath": "/member/tagsmanage/customerTags",
+              "alias": "customerTags"
+            },
+            {
+              "id": "member.tagsmanage.crowdmarking",
+              "name": "人群打标",
+              "sourcePath": "/member/tagsmanage/crowdMarking",
+              "alias": "crowdMarking"
+            }
+          ]
+        },
+        {
+          "id": "member.membertouch",
+          "name": "会员触达",
+          "children": [
+            {
+              "id": "member.membertouch.smssend",
+              "name": "群发短信",
+              "sourcePath": "/member/membertouch/smssend",
+              "alias": "smssend"
+            },
+            {
+              "id": "member.membertouch.arrivalnotice",
+              "name": "到货通知",
+              "sourcePath": "/member/membertouch/arrivalnotice",
+              "alias": "arrivalnotice"
+            }
+          ]
+        },
+        {
+          "id": "member.membersetting",
+          "name": "会员设置",
+          "children": [
+            {
+              "id": "member.membersetting.manageinfomation",
+              "name": "注册配置",
+              "sourcePath": "/member/membersetting/Manageinfomation",
+              "alias": "manageinfomation"
+            },
+            {
+              "id": "member.membersetting.closeaccount",
+              "name": "注销配置",
+              "sourcePath": "/member/membersetting/closeAccount",
+              "alias": "closeAccount"
+            },
+            {
+              "id": "member.membersetting.trustlogin",
+              "name": "信任登录",
+              "sourcePath": "/member/membersetting/trustlogin",
+              "alias": "trustlogin"
+            }
+          ]
+        },
+        {
+          "id": "member.whitelistlist",
+          "name": "会员白名单",
+          "sourcePath": "/member/whitelistlist",
+          "alias": "whitelistlist"
+        },
+        {
+          "id": "member.whitelistuploade",
+          "name": "白名单导入",
+          "sourcePath": "/member/whitelistuploade",
+          "alias": "whitelistuploade"
+        }
+      ]
+    },
+    {
+      "id": "sellers",
+      "name": "商户",
+      "children": [
+        {
+          "id": "sellers.salesetting",
+          "name": "商户设置",
+          "children": [
+            {
+              "id": "sellers.salesetting.setting",
+              "name": "商户类目",
+              "sourcePath": "/sellers/salesetting/setting",
+              "alias": "storemanager_setting"
+            }
+          ]
+        },
+        {
+          "id": "sellers.salesorganization",
+          "name": "销售组织",
+          "children": [
+            {
+              "id": "sellers.salesorganization.list",
+              "name": "商户",
+              "sourcePath": "/sellers/salesorganization/list",
+              "alias": "storemanager"
+            },
+            {
+              "id": "sellers.salesorganization.application",
+              "name": "入驻审核",
+              "sourcePath": "/sellers/salesorganization/application",
+              "alias": "application"
+            }
+          ]
+        },
+        {
+          "id": "sellers.storemanager",
+          "name": "店铺管理",
+          "children": [
+            {
+              "id": "sellers.storemanager.marketingdistributor",
+              "name": "入驻店铺",
+              "sourcePath": "/sellers/storemanager/marketingdistributor",
+              "alias": "marketingsellers"
+            },
+            {
+              "id": "sellers.storemanager.distributoraftersalesaddress",
+              "name": "退货地址",
+              "sourcePath": "/sellers/storemanager/distributoraftersalesaddress",
+              "alias": "distributoraftersalesaddress1"
+            },
+            {
+              "id": "sellers.storemanager.distributortags",
+              "name": "店铺标签",
+              "sourcePath": "/sellers/storemanager/distributortags",
+              "alias": "Sellerstags"
+            },
+            {
+              "id": "sellers.storemanager.storecategory",
+              "name": "门店分类",
+              "sourcePath": "/sellers/storemanager/storecategory",
+              "alias": "storecategory"
+            },
+            {
+              "id": "sellers.storemanager.nearbystoreinfo",
+              "name": "附近门店信息",
+              "sourcePath": "/sellers/storemanager/nearbystoreinfo",
+              "alias": "nearbystoreinfo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supply",
+      "name": "供应",
+      "children": [
+        {
+          "id": "supply.supplygoods",
+          "name": "供应商商品",
+          "children": [
+            {
+              "id": "supply.supplygoods.supplier_goods_list",
+              "name": "商品管理",
+              "sourcePath": "/supply/supplygoods/supplier_goods_list",
+              "alias": "supplier_goods_list"
+            },
+            {
+              "id": "supply.supplygoods.suppliergoods",
+              "name": "商品审核",
+              "sourcePath": "/supply/supplygoods/suppliergoods",
+              "alias": "goods_suppliergoods"
+            }
+          ]
+        },
+        {
+          "id": "supply.supplymanage",
+          "name": "供应商管理",
+          "children": [
+            {
+              "id": "supply.supplymanage.supplier_list",
+              "name": "供应商列表",
+              "sourcePath": "/supply/supplymanage/supplier_list",
+              "alias": "supplier_list"
+            },
+            {
+              "id": "supply.supplymanage.supplier",
+              "name": "供应商账号",
+              "sourcePath": "/supply/supplymanage/supplier",
+              "alias": "supplier"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "营销",
+      "children": [
+        {
+          "id": "marketing.coupon",
+          "name": "卡券",
+          "children": [
+            {
+              "id": "marketing.coupon.membermarketing",
+              "name": "券管理",
+              "sourcePath": "/marketing/coupon/membermarketing",
+              "alias": "membermarketing"
+            },
+            {
+              "id": "marketing.coupon.couponspackage",
+              "name": "券包管理",
+              "sourcePath": "/marketing/coupon/couponspackage",
+              "alias": "couponspackage"
+            },
+            {
+              "id": "marketing.coupon.coupongive",
+              "name": "发券记录",
+              "sourcePath": "/marketing/coupon/coupongive",
+              "alias": "coupongive"
+            },
+            {
+              "id": "marketing.coupon.couponsend",
+              "name": "群发优惠券",
+              "sourcePath": "/marketing/coupon/couponsend",
+              "alias": "couponsend"
+            }
+          ]
+        },
+        {
+          "id": "marketing.promotion",
+          "name": "促销",
+          "children": [
+            {
+              "id": "marketing.promotion.marketingsfulldiscount",
+              "name": "满折",
+              "sourcePath": "/marketing/promotion/marketingsfulldiscount",
+              "alias": "marketingsfulldiscount"
+            },
+            {
+              "id": "marketing.promotion.marketingsfullminus",
+              "name": "满减",
+              "sourcePath": "/marketing/promotion/Marketingsfullminus",
+              "alias": "Marketingsfullminus"
+            },
+            {
+              "id": "marketing.promotion.marketingsfullgift",
+              "name": "满赠",
+              "sourcePath": "/marketing/promotion/Marketingsfullgift",
+              "alias": "Marketingsfullgift"
+            },
+            {
+              "id": "marketing.promotion.limitedtimesale",
+              "name": "限时特惠",
+              "sourcePath": "/marketing/promotion/limitedtimesale",
+              "alias": "limitedtimesale"
+            },
+            {
+              "id": "marketing.promotion.marketingspluspricebuy",
+              "name": "加价购",
+              "sourcePath": "/marketing/promotion/Marketingspluspricebuy",
+              "alias": "marketingspluspricebuy"
+            },
+            {
+              "id": "marketing.promotion.marketingpackage",
+              "name": "组合购",
+              "sourcePath": "/marketing/promotion/marketingpackage",
+              "alias": "marketingpackage"
+            }
+          ]
+        },
+        {
+          "id": "marketing.membermarket",
+          "name": "会员营销",
+          "children": [
+            {
+              "id": "marketing.membermarket.marketingindex",
+              "name": "新客营销",
+              "sourcePath": "/marketing/membermarket/marketingindex",
+              "alias": "marketingindex"
+            },
+            {
+              "id": "marketing.membermarket.pointupvaluation",
+              "name": "积分升值",
+              "sourcePath": "/marketing/membermarket/pointupvaluation",
+              "alias": "pointupvaluation"
+            },
+            {
+              "id": "marketing.membermarket.specificcrowddiscount",
+              "name": "定向营销",
+              "sourcePath": "/marketing/membermarket/specificcrowddiscount",
+              "alias": "SpecificCrowdDiscount"
+            },
+            {
+              "id": "marketing.membermarket.memberpreference",
+              "name": "优先购",
+              "sourcePath": "/marketing/membermarket/memberpreference",
+              "alias": "memberpreference"
+            },
+            {
+              "id": "marketing.membermarket.marketingactivity",
+              "name": "自动化营销",
+              "sourcePath": "/marketing/membermarket/marketingactivity",
+              "alias": "marketingactivity"
+            },
+            {
+              "id": "marketing.membermarket.recommendlike",
+              "name": "商品推荐",
+              "sourcePath": "/marketing/membermarket/recommendlike",
+              "alias": "recommendlike"
+            }
+          ]
+        },
+        {
+          "id": "marketing.fissionmarketing",
+          "name": "裂变营销",
+          "children": [
+            {
+              "id": "marketing.fissionmarketing.groupsindex",
+              "name": "拼团",
+              "sourcePath": "/marketing/fissionmarketing/groupsindex",
+              "alias": "groupsindex"
+            }
+          ]
+        },
+        {
+          "id": "marketing.popularize",
+          "name": "分销推广",
+          "children": [
+            {
+              "id": "marketing.popularize.popularizesetting",
+              "name": "基础设置",
+              "sourcePath": "/marketing/popularize/popularizesetting",
+              "alias": "popularizesetting"
+            },
+            {
+              "id": "marketing.popularize.popularizelist",
+              "name": "推广员管理",
+              "sourcePath": "/marketing/popularize/popularizelist",
+              "alias": "popularizelist"
+            },
+            {
+              "id": "marketing.popularize.promotersetting",
+              "name": "等级管理",
+              "sourcePath": "/marketing/popularize/promotersetting",
+              "alias": "promotersetting"
+            },
+            {
+              "id": "marketing.popularize.popularizedata",
+              "name": "推广员业绩",
+              "sourcePath": "/marketing/popularize/popularizedata",
+              "alias": "popularizedata"
+            },
+            {
+              "id": "marketing.popularize.popularizewithdraw",
+              "name": "提现申请",
+              "sourcePath": "/marketing/popularize/popularizewithdraw",
+              "alias": "popularizewithdraw"
+            },
+            {
+              "id": "marketing.popularize.popularizegoods",
+              "name": "分销商品",
+              "sourcePath": "/marketing/popularize/popularizegoods",
+              "alias": "popularizegoods"
+            },
+            {
+              "id": "marketing.popularize.taskbrokerage",
+              "name": "任务佣金明细",
+              "sourcePath": "/marketing/popularize/taskbrokerage",
+              "alias": "taskbrokerage"
+            },
+            {
+              "id": "marketing.popularize.taskbrokeragecount",
+              "name": "任务佣金统计",
+              "sourcePath": "/marketing/popularize/taskbrokeragecount",
+              "alias": "taskbrokeragecount"
+            }
+          ]
+        },
+        {
+          "id": "marketing.marketing.apply",
+          "name": "活动报名",
+          "children": [
+            {
+              "id": "marketing.marketing.apply.registrationactivity",
+              "name": "全部活动",
+              "sourcePath": "/marketing/marketing/apply/registrationactivity",
+              "alias": "Registrationactivity"
+            },
+            {
+              "id": "marketing.marketing.apply.registrationrecord",
+              "name": "报名记录",
+              "sourcePath": "/marketing/marketing/apply/Registrationrecord",
+              "alias": "Registrationrecord"
+            },
+            {
+              "id": "marketing.marketing.apply.formattrs",
+              "name": "表单元素",
+              "sourcePath": "/marketing/marketing/apply/formattrs",
+              "alias": "formattrs"
+            },
+            {
+              "id": "marketing.marketing.apply.formtemplate",
+              "name": "表单模板",
+              "sourcePath": "/marketing/marketing/apply/formtemplate",
+              "alias": "formtemplate"
+            }
+          ]
+        },
+        {
+          "id": "marketing.liveroomlist",
+          "name": "小程序直播",
+          "sourcePath": "/marketing/liveroomlist",
+          "alias": "liveroomlist"
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "name": "内容",
+      "children": [
+        {
+          "id": "site.article",
+          "name": "软文",
+          "children": [
+            {
+              "id": "site.article.planting",
+              "name": "软文列表",
+              "sourcePath": "/site/article/planting",
+              "alias": "planting"
+            },
+            {
+              "id": "site.article.articlecolumns",
+              "name": "软文频道",
+              "sourcePath": "/site/article/articlecolumns",
+              "alias": "articlecolumns"
+            }
+          ]
+        },
+        {
+          "id": "site.material",
+          "name": "素材",
+          "children": [
+            {
+              "id": "site.material.brandmaterial",
+              "name": "素材管理",
+              "sourcePath": "/site/material/brandmaterial",
+              "alias": "brandmaterial"
+            }
+          ]
+        },
+        {
+          "id": "site.ugc",
+          "name": "UGC社区",
+          "children": [
+            {
+              "id": "site.ugc.ugcindex",
+              "name": "笔记管理",
+              "sourcePath": "/site/ugc/ugcindex",
+              "alias": "ugcindex"
+            },
+            {
+              "id": "site.ugc.ugcflags",
+              "name": "角标管理",
+              "sourcePath": "/site/ugc/ugcflags",
+              "alias": "ugcflags"
+            },
+            {
+              "id": "site.ugc.ugctopic",
+              "name": "笔记话题",
+              "sourcePath": "/site/ugc/ugctopic",
+              "alias": "ugctopic"
+            },
+            {
+              "id": "site.ugc.ugcreview",
+              "name": "笔记评论",
+              "sourcePath": "/site/ugc/ugcreview",
+              "alias": "ugcreview"
+            },
+            {
+              "id": "site.ugc.ugcpoint",
+              "name": "评论设置",
+              "sourcePath": "/site/ugc/ugcpoint",
+              "alias": "ugcpoint"
+            }
+          ]
+        },
+        {
+          "id": "site.share",
+          "name": "分享转发",
+          "children": [
+            {
+              "id": "site.share.sharesetting",
+              "name": "分享设置",
+              "sourcePath": "/site/share/sharesetting",
+              "alias": "sharesetting"
+            }
+          ]
+        },
+        {
+          "id": "site.evaluate",
+          "name": "用户评价",
+          "children": [
+            {
+              "id": "site.evaluate.rate",
+              "name": "商品评价",
+              "sourcePath": "/site/evaluate/rate",
+              "alias": "rate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "name": "财务",
+      "children": [
+        {
+          "id": "financial.financialmanage",
+          "name": "交易流水",
+          "children": [
+            {
+              "id": "financial.financialmanage.servicepayment",
+              "name": "交易单",
+              "sourcePath": "/financial/financialManage/servicepayment",
+              "alias": "financialManageservicepayment"
+            },
+            {
+              "id": "financial.financialmanage.aftersalesrefundlist",
+              "name": "退款单",
+              "sourcePath": "/financial/financialManage/aftersalesrefundlist",
+              "alias": "financialFinancialManageAftersalesrefundlist"
+            },
+            {
+              "id": "financial.financialmanage.refunderrorlogs",
+              "name": "退款失败",
+              "sourcePath": "/financial/financialManage/Refunderrorlogs",
+              "alias": "Refunderrorlogs"
+            }
+          ]
+        },
+        {
+          "id": "financial.settlement",
+          "name": "结算",
+          "children": [
+            {
+              "id": "financial.settlement.summary",
+              "name": "结算汇总",
+              "sourcePath": "/financial/settlement/summary",
+              "alias": "summary"
+            },
+            {
+              "id": "financial.settlement.configure",
+              "name": "结算配置",
+              "sourcePath": "/financial/settlement/configure",
+              "alias": "configure"
+            }
+          ]
+        },
+        {
+          "id": "financial.settlement_supplier",
+          "name": "供应商结算",
+          "children": [
+            {
+              "id": "financial.settlement_supplier.configure_supplier",
+              "name": "结算配置",
+              "sourcePath": "/financial/settlement_supplier/configure_supplier",
+              "alias": "configure_supplier"
+            },
+            {
+              "id": "financial.settlement_supplier.summary_supplier",
+              "name": "结算汇总",
+              "sourcePath": "/financial/settlement_supplier/summary_supplier",
+              "alias": "summary_supplier"
+            }
+          ]
+        },
+        {
+          "id": "financial.examine",
+          "name": "线下转账",
+          "children": [
+            {
+              "id": "financial.examine.transfer",
+              "name": "转账凭证审核",
+              "sourcePath": "/financial/examine/transfer",
+              "alias": "transfer"
+            }
+          ]
+        },
+        {
+          "id": "financial.invoice",
+          "name": "发票",
+          "children": [
+            {
+              "id": "financial.invoice.invoice-list",
+              "name": "开票申请",
+              "sourcePath": "/financial/invoice/invoice-list",
+              "alias": "invoice-list"
+            },
+            {
+              "id": "financial.invoice.setting",
+              "name": "发票设置",
+              "sourcePath": "/financial/invoice/setting",
+              "alias": "invoiceSetting"
+            },
+            {
+              "id": "financial.invoice.information",
+              "name": "销方信息",
+              "sourcePath": "/financial/invoice/information",
+              "alias": "invoiceInfo"
+            },
+            {
+              "id": "financial.invoice.invoicetax",
+              "name": "开票税率",
+              "sourcePath": "/financial/invoice/invoiceTax",
+              "alias": "invoiceTax"
+            },
+            {
+              "id": "financial.invoice.invoiceconfirmation",
+              "name": "专票确认书",
+              "sourcePath": "/financial/invoice/invoiceConfirmation",
+              "alias": "invoiceConfirmation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "companydata",
+      "name": "数据",
+      "children": [
+        {
+          "id": "companydata.statistics",
+          "name": "统计",
+          "children": [
+            {
+              "id": "companydata.statistics.goodsstatistics",
+              "name": "商品统计",
+              "sourcePath": "/companydata/statistics/goodsstatistics",
+              "alias": "goodsstatistics"
+            },
+            {
+              "id": "companydata.statistics.orderstatistics",
+              "name": "交易统计",
+              "sourcePath": "/companydata/statistics/orderstatistics",
+              "alias": "orderstatistics"
+            },
+            {
+              "id": "companydata.statistics.memberstatistics",
+              "name": "会员统计",
+              "sourcePath": "/companydata/statistics/memberstatistics",
+              "alias": "member-statistics"
+            },
+            {
+              "id": "companydata.statistics.distributordata",
+              "name": "店铺统计",
+              "sourcePath": "/companydata/statistics/distributordata",
+              "alias": "distributordata"
+            }
+          ]
+        },
+        {
+          "id": "companydata.report",
+          "name": "报表",
+          "children": [
+            {
+              "id": "companydata.report.baseexport",
+              "name": "导出记录",
+              "sourcePath": "/companydata/report/baseexport",
+              "alias": "baseexport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wxapp",
+      "name": "装修",
+      "children": [
+        {
+          "id": "wxapp.manage",
+          "name": "移动商城",
+          "children": [
+            {
+              "id": "wxapp.manage.templateedit",
+              "name": "首页",
+              "sourcePath": "/wxapp/manage/templateedit",
+              "alias": "wxapp-template-edit"
+            },
+            {
+              "id": "wxapp.manage.editcategory",
+              "name": "分类页",
+              "sourcePath": "/wxapp/manage/editcategory",
+              "alias": "wxapp-editcategory"
+            },
+            {
+              "id": "wxapp.manage.custompage",
+              "name": "自定义页",
+              "sourcePath": "/wxapp/manage/custompage",
+              "alias": "wxapp-custompage"
+            },
+            {
+              "id": "wxapp.manage.colorstyle",
+              "name": "商城配色",
+              "sourcePath": "/wxapp/manage/colorstyle",
+              "alias": "colorstyle"
+            },
+            {
+              "id": "wxapp.manage.wxshopsetting",
+              "name": "商城信息",
+              "sourcePath": "/wxapp/manage/wxshopsetting",
+              "alias": "wxshopsetting"
+            },
+            {
+              "id": "wxapp.manage.openscreenad",
+              "name": "开屏广告",
+              "sourcePath": "/wxapp/manage/openscreenad",
+              "alias": "openscreenad"
+            }
+          ]
+        },
+        {
+          "id": "wxapp.pcmall",
+          "name": "PC商城",
+          "children": [
+            {
+              "id": "wxapp.pcmall.templatelist",
+              "name": "模板列表",
+              "sourcePath": "/wxapp/pcmall/templatelist",
+              "alias": "templatelist"
+            },
+            {
+              "id": "wxapp.pcmall.web-menus",
+              "name": "导航菜单",
+              "sourcePath": "/wxapp/pcmall/web-menus",
+              "alias": "web-menus"
+            },
+            {
+              "id": "wxapp.pcmall.design",
+              "name": "模板编辑",
+              "sourcePath": "/wxapp/pcmall/design",
+              "alias": "design"
+            },
+            {
+              "id": "wxapp.pcmall.loginpagesetting",
+              "name": "商城配置",
+              "sourcePath": "/wxapp/pcmall/loginPageSetting",
+              "alias": "loginPageSetting"
+            },
+            {
+              "id": "wxapp.pcmall.pageseo",
+              "name": "页面SEO",
+              "sourcePath": "/wxapp/pcmall/pageseo",
+              "alias": "pageseo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rewardsstore",
+      "name": "积分商城",
+      "children": [
+        {
+          "id": "rewardsstore.rewarditem",
+          "name": "积分商品",
+          "sourcePath": "/rewardsStore/rewardItem",
+          "alias": "rewardItemManagement"
+        },
+        {
+          "id": "rewardsstore.rewardorder",
+          "name": "积分订单",
+          "sourcePath": "/rewardsStore/rewardorder",
+          "alias": "rewardordermanagement"
+        },
+        {
+          "id": "rewardsstore.basicsettings",
+          "name": "基础配置",
+          "sourcePath": "/rewardsStore/basicSettings",
+          "alias": "basicSettings"
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "name": "应用",
+      "children": [
+        {
+          "id": "applications.bspay",
+          "name": "斗拱分账",
+          "children": [
+            {
+              "id": "applications.bspay.user_audit",
+              "name": "用户进件审批",
+              "sourcePath": "/applications/bspay/user_audit",
+              "alias": "user_audit"
+            },
+            {
+              "id": "applications.bspay.trades",
+              "name": "分账明细",
+              "sourcePath": "/applications/bspay/trades",
+              "alias": "bspay_trades"
+            }
+          ]
+        },
+        {
+          "id": "applications.shuyun-data-winner",
+          "name": "数云数据赢家",
+          "children": [
+            {
+              "id": "applications.shuyun-data-winner.crm-setting",
+              "name": "CRM设置",
+              "sourcePath": "/applications/shuyun-data-winner/crm-setting",
+              "alias": "crm-setting"
+            }
+          ]
+        },
+        {
+          "id": "applications.ec",
+          "name": "企业购",
+          "children": [
+            {
+              "id": "applications.ec.company",
+              "name": "企业管理",
+              "sourcePath": "/applications/ec/company",
+              "alias": "company-admin"
+            },
+            {
+              "id": "applications.ec.store-home",
+              "name": "内购模版",
+              "sourcePath": "/applications/ec/store-home",
+              "alias": "enterprise-purchase-store-home"
+            },
+            {
+              "id": "applications.ec.employee",
+              "name": "员工管理",
+              "sourcePath": "/applications/ec/employee",
+              "alias": "employee-admin"
+            },
+            {
+              "id": "applications.ec.purchaseactivity",
+              "name": "活动管理",
+              "sourcePath": "/applications/ec/purchaseactivity",
+              "alias": "purchase-admin"
+            },
+            {
+              "id": "applications.ec.purchaseorder",
+              "name": "订单管理",
+              "sourcePath": "/applications/ec/purchaseorder",
+              "alias": "purchase-list"
+            }
+          ]
+        },
+        {
+          "id": "applications.guide",
+          "name": "导购助手",
+          "children": [
+            {
+              "id": "applications.guide.workwechat",
+              "name": "企业微信设置",
+              "sourcePath": "/applications/guide/workwechat",
+              "alias": "workwechat"
+            },
+            {
+              "id": "applications.guide.salespersonshelfindex",
+              "name": "导购货架模板",
+              "sourcePath": "/applications/guide/salespersonshelfindex",
+              "alias": "salespersonshelfindex"
+            }
+          ]
+        },
+        {
+          "id": "applications.community",
+          "name": "社区团购",
+          "children": [
+            {
+              "id": "applications.community.activity",
+              "name": "活动管理",
+              "sourcePath": "/applications/community/activity",
+              "alias": "activity"
+            },
+            {
+              "id": "applications.community.communitygoods",
+              "name": "活动商品",
+              "sourcePath": "/applications/community/communitygoods",
+              "alias": "communitygoods"
+            },
+            {
+              "id": "applications.community.order",
+              "name": "活动订单",
+              "sourcePath": "/applications/community/order",
+              "alias": "communityorder"
+            },
+            {
+              "id": "applications.community.setting",
+              "name": "活动配置",
+              "sourcePath": "/applications/community/setting",
+              "alias": "communitysetting"
+            },
+            {
+              "id": "applications.community.subdistrict",
+              "name": "社区管理",
+              "sourcePath": "/applications/community/subdistrict",
+              "alias": "subdistrict"
+            },
+            {
+              "id": "applications.community.chief",
+              "name": "团长管理",
+              "sourcePath": "/applications/community/chief",
+              "alias": "communitychief"
+            },
+            {
+              "id": "applications.community.achievement",
+              "name": "团长业绩",
+              "sourcePath": "/applications/community/achievement",
+              "alias": "achievement"
+            },
+            {
+              "id": "applications.community.withdraw",
+              "name": "提现申请",
+              "sourcePath": "/applications/community/withdraw",
+              "alias": "withdraw"
+            },
+            {
+              "id": "applications.community.chiefupload",
+              "name": "团长导入",
+              "sourcePath": "/applications/community/chiefupload",
+              "alias": "chiefupload1"
+            }
+          ]
+        },
+        {
+          "id": "applications.integration.appcenter",
+          "name": "应用市场",
+          "sourcePath": "/applications/shopex/appcenter",
+          "alias": "shopex-appcenter"
+        }
+      ]
+    },
+    {
+      "id": "setting",
+      "name": "设置",
+      "children": [
+        {
+          "id": "setting.staff",
+          "name": "系统账号",
+          "children": [
+            {
+              "id": "setting.staff.platformstaff",
+              "name": "平台账号",
+              "sourcePath": "/setting/staff/Platformstaff",
+              "alias": "platformstaff"
+            },
+            {
+              "id": "setting.staff.platformstaffroles",
+              "name": "系统角色",
+              "sourcePath": "/setting/staff/Platformstaffroles",
+              "alias": "platformstaffroles"
+            },
+            {
+              "id": "setting.staff.storemanager",
+              "name": "商户账号",
+              "sourcePath": "/setting/staff/storemanager",
+              "alias": "storemanager_account"
+            },
+            {
+              "id": "setting.staff.merchantstaff",
+              "name": "店铺账号",
+              "sourcePath": "/setting/staff/Merchantstaff",
+              "alias": "merchantstaff"
+            }
+          ]
+        },
+        {
+          "id": "setting.menumanage",
+          "name": "菜单管理",
+          "children": [
+            {
+              "id": "setting.menumanage.shopmenus",
+              "name": "商城菜单",
+              "sourcePath": "/setting/menumanage/shopmenus",
+              "alias": "shopmenus"
+            },
+            {
+              "id": "setting.menumanage.distributormenu",
+              "name": "店铺菜单",
+              "sourcePath": "/setting/menumanage/distributormenu",
+              "alias": "distributormenu"
+            },
+            {
+              "id": "setting.menumanage.merchantmenu",
+              "name": "商户菜单",
+              "sourcePath": "/setting/menumanage/merchantmenu",
+              "alias": "merchantmenu"
+            },
+            {
+              "id": "setting.menumanage.suppliermenus",
+              "name": "供应商菜单",
+              "sourcePath": "/setting/menumanage/suppliermenus",
+              "alias": "suppliermenus"
+            }
+          ]
+        },
+        {
+          "id": "setting.systemsetting",
+          "name": "系统配置",
+          "children": [
+            {
+              "id": "setting.systemsetting.publicsetting",
+              "name": "通用设置",
+              "sourcePath": "/setting/systemsetting/publicsetting",
+              "alias": "publicsetting"
+            },
+            {
+              "id": "setting.systemsetting.webprivacystatement",
+              "name": "web隐私声明",
+              "sourcePath": "/setting/systemsetting/webPrivacyStatement",
+              "alias": "webPrivacyStatement"
+            },
+            {
+              "id": "setting.systemsetting.mailservicesetting",
+              "name": "邮件服务配置",
+              "sourcePath": "/setting/systemsetting/mailServiceSetting",
+              "alias": "mailServiceSetting"
+            },
+            {
+              "id": "setting.systemsetting.assetpayment",
+              "name": "支付配置",
+              "sourcePath": "/setting/systemsetting/assetpayment",
+              "alias": "assetpayment"
+            },
+            {
+              "id": "setting.systemsetting.datamessage",
+              "name": "短信服务",
+              "sourcePath": "/setting/systemsetting/datamessage",
+              "alias": "datamessage"
+            },
+            {
+              "id": "setting.systemsetting.mapsetting",
+              "name": "地图服务",
+              "sourcePath": "/setting/systemsetting/mapsetting",
+              "alias": "mapsetting"
+            },
+            {
+              "id": "setting.systemsetting.invoinceconfiguration",
+              "name": "开票配置",
+              "sourcePath": "/setting/systemsetting/invoinceConfiguration",
+              "alias": "invoinceConfiguration"
+            },
+            {
+              "id": "setting.systemsetting.yilianyun",
+              "name": "小票打印",
+              "sourcePath": "/setting/systemsetting/Yilianyun",
+              "alias": "Yilianyun"
+            },
+            {
+              "id": "setting.systemsetting.ugctpos",
+              "name": "UGC审核配置",
+              "sourcePath": "/setting/systemsetting/ugctpos",
+              "alias": "ugctpos"
+            },
+            {
+              "id": "setting.systemsetting.wxaindex",
+              "name": "小程序管理",
+              "sourcePath": "/setting/systemsetting/wxaindex",
+              "alias": "wxaindex"
+            },
+            {
+              "id": "setting.systemsetting.editdashboard",
+              "name": "数据分析",
+              "sourcePath": "/setting/systemsetting/editdashboard",
+              "alias": "editdashboard"
+            },
+            {
+              "id": "setting.systemsetting.editsourcemanagement",
+              "name": "千人千码",
+              "sourcePath": "/setting/systemsetting/editsourcemanagement",
+              "alias": "editsourcemanagement"
+            },
+            {
+              "id": "setting.systemsetting.noticemessage",
+              "name": "消息模板",
+              "sourcePath": "/setting/systemsetting/noticemessage",
+              "alias": "noticemessage"
+            },
+            {
+              "id": "setting.systemsetting.wxappchat",
+              "name": "小程序客服",
+              "sourcePath": "/setting/systemsetting/wxappchat",
+              "alias": "wxappchat"
+            },
+            {
+              "id": "setting.systemsetting.echat",
+              "name": "一洽客服",
+              "sourcePath": "/setting/systemsetting/echat",
+              "alias": "EChat"
+            },
+            {
+              "id": "setting.systemsetting.meiqia",
+              "name": "美洽客服",
+              "sourcePath": "/setting/systemsetting/meiqia",
+              "alias": "meiqia"
+            },
+            {
+              "id": "setting.systemsetting.wdtsetting",
+              "name": "旺店通",
+              "sourcePath": "/setting/systemsetting/wdtSetting",
+              "alias": "wdtSetting"
+            },
+            {
+              "id": "setting.systemsetting.jstsetting",
+              "name": "聚水潭",
+              "sourcePath": "/setting/systemsetting/jstSetting",
+              "alias": "jstSetting"
+            },
+            {
+              "id": "setting.systemsetting.certificate",
+              "name": "ERP 对接",
+              "sourcePath": "/setting/systemsetting/certificate",
+              "alias": "certificate"
+            },
+            {
+              "id": "setting.systemsetting.domain_setting",
+              "name": "域名设置",
+              "sourcePath": "/setting/systemsetting/domain_setting",
+              "alias": "domain_setting"
+            },
+            {
+              "id": "setting.systemsetting.approve",
+              "name": "脱敏数据申请",
+              "sourcePath": "/setting/systemsetting/approve",
+              "alias": "approveDataPass"
+            },
+            {
+              "id": "setting.systemsetting.apply",
+              "name": "脱敏申请审批",
+              "sourcePath": "/setting/systemsetting/apply",
+              "alias": "applyDataPass"
+            },
+            {
+              "id": "setting.systemsetting.extminilink",
+              "name": "外链小程序",
+              "sourcePath": "/setting/systemsetting/extminilink",
+              "alias": "extminilink"
+            },
+            {
+              "id": "setting.systemsetting.damocrm",
+              "name": "达摩CRM",
+              "sourcePath": "/setting/systemsetting/damoCrm",
+              "alias": "damoCrm"
+            },
+            {
+              "id": "setting.systemsetting.basecurrency",
+              "name": "货币管理",
+              "sourcePath": "/setting/systemsetting/basecurrency",
+              "alias": "basecurrency"
+            }
+          ]
+        },
+        {
+          "id": "setting.delivery",
+          "name": "配送设置",
+          "children": [
+            {
+              "id": "setting.delivery.logistics",
+              "name": "配送设置",
+              "sourcePath": "/setting/delivery/logistics",
+              "alias": "logistics"
+            },
+            {
+              "id": "setting.delivery.shippingtemplates",
+              "name": "运费模板",
+              "sourcePath": "/setting/delivery/shippingtemplates",
+              "alias": "shippingtemplates"
+            },
+            {
+              "id": "setting.delivery.kdniao",
+              "name": "物流查询配置",
+              "sourcePath": "/setting/delivery/kdniao",
+              "alias": "kdniao"
+            },
+            {
+              "id": "setting.delivery.selfdeliverystaff",
+              "name": "配送员管理",
+              "sourcePath": "/setting/delivery/selfdeliverystaff",
+              "alias": "setting_staffself_deliverystaff"
+            },
+            {
+              "id": "setting.delivery.deliverystaffstatistics",
+              "name": "配送员业绩",
+              "sourcePath": "/setting/delivery/deliverystaffstatistics",
+              "alias": "companydata_deliverystaffstatistics"
+            },
+            {
+              "id": "setting.delivery.dada",
+              "name": "达达账户",
+              "sourcePath": "/setting/delivery/dada",
+              "alias": "dada"
+            }
+          ]
+        },
+        {
+          "id": "setting.systeminfo",
+          "name": "系统信息",
+          "children": [
+            {
+              "id": "setting.systeminfo.operatorlogs",
+              "name": "操作日志",
+              "sourcePath": "/setting/systeminfo/operatorlogs",
+              "alias": "operator-logs"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "merchant": [
+    {
+      "id": "overview",
+      "name": "概况",
+      "sourcePath": "/merchant",
+      "alias": "merchant"
+    },
+    {
+      "id": "order",
+      "name": "交易",
+      "children": [
+        {
+          "id": "order.tradenormalorders",
+          "name": "实物订单",
+          "sourcePath": "/merchant/order/tradenormalorders",
+          "alias": "tradenormalorders"
+        },
+        {
+          "id": "order.aftersaleslist",
+          "name": "售后列表",
+          "sourcePath": "/merchant/order/aftersaleslist",
+          "alias": "aftersaleslist"
+        },
+        {
+          "id": "order.tradepayment",
+          "name": "交易单",
+          "sourcePath": "/merchant/order/tradepayment",
+          "alias": "tradepayment"
+        },
+        {
+          "id": "order.aftersalesrefundlist",
+          "name": "退款单",
+          "sourcePath": "/merchant/order/aftersalesrefundlist",
+          "alias": "aftersalesrefundlist"
+        },
+        {
+          "id": "order.refunderrorlogs",
+          "name": "退款失败日志",
+          "sourcePath": "/merchant/order/Refunderrorlogs",
+          "alias": "Refunderrorlogs"
+        }
+      ]
+    },
+    {
+      "id": "sellers",
+      "name": "商家",
+      "children": [
+        {
+          "id": "sellers.merchantinfo",
+          "name": "商家信息",
+          "sourcePath": "/merchant/sellers/merchantinfo",
+          "alias": "merchantinfo"
+        },
+        {
+          "id": "sellers.marketingdistributor",
+          "name": "店铺列表",
+          "sourcePath": "/merchant/sellers/marketingdistributor",
+          "alias": "marketingdistributor"
+        },
+        {
+          "id": "sellers.distributoraftersalesaddress",
+          "name": "售后地址",
+          "sourcePath": "/merchant/sellers/distributoraftersalesaddress",
+          "alias": "distributoraftersalesaddress"
+        }
+      ]
+    },
+    {
+      "id": "companydata",
+      "name": "统计",
+      "children": [
+        {
+          "id": "companydata.orderstatistics",
+          "name": "交易统计",
+          "sourcePath": "/merchant/companydata/orderstatistics",
+          "alias": "orderstatistics"
+        },
+        {
+          "id": "companydata.distributordata",
+          "name": "店铺统计",
+          "sourcePath": "/merchant/companydata/distributordata",
+          "alias": "distributordata"
+        },
+        {
+          "id": "companydata.goodsstatistics",
+          "name": "商品统计",
+          "sourcePath": "/merchant/companydata/goodsstatistics",
+          "alias": "goodsstatistics"
+        },
+        {
+          "id": "companydata.financial.settlement",
+          "name": "结算",
+          "children": [
+            {
+              "id": "companydata.financial.settlement.summary",
+              "name": "结算汇总",
+              "sourcePath": "/merchant/companydata/financial/settlement/summary",
+              "alias": "summary"
+            }
+          ]
+        },
+        {
+          "id": "companydata.deliverystaffstatistics",
+          "name": "配送员业绩",
+          "sourcePath": "/merchant/companydata/deliverystaffstatistics",
+          "alias": "merchant_companydata_deliverystaffstatistics"
+        }
+      ]
+    },
+    {
+      "id": "setting",
+      "name": "设置",
+      "children": [
+        {
+          "id": "setting.merchantstaff",
+          "name": "店铺管理员",
+          "sourcePath": "/merchant/setting/Merchantstaff",
+          "alias": "Merchantstaff"
+        },
+        {
+          "id": "setting.staff.selfdeliverystaff",
+          "name": "配送员",
+          "sourcePath": "/merchant/setting/staff/selfdeliverystaff",
+          "alias": "merchant_setting_staff_selfdeliverystaff"
+        },
+        {
+          "id": "setting.account",
+          "name": "账号管理",
+          "sourcePath": "/merchant/setting/account",
+          "alias": "account"
+        },
+        {
+          "id": "setting.datapassapply",
+          "name": "权限审批",
+          "sourcePath": "/merchant/setting/datapassapply",
+          "alias": "datapassapply"
+        },
+        {
+          "id": "setting.baseexport",
+          "name": "导出列表",
+          "sourcePath": "/merchant/setting/baseexport",
+          "alias": "baseexport"
+        },
+        {
+          "id": "setting.operatorlogs",
+          "name": "操作日志",
+          "sourcePath": "/merchant/setting/operatorlogs",
+          "alias": "operatorlogs"
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "name": "应用",
+      "children": [
+        {
+          "id": "applications.bspay",
+          "name": "斗拱分账",
+          "children": [
+            {
+              "id": "applications.bspay.user",
+              "name": "用户进件",
+              "sourcePath": "/merchant/applications/bspay/user",
+              "alias": "user"
+            },
+            {
+              "id": "applications.bspay.trades",
+              "name": "分账明细",
+              "sourcePath": "/merchant/applications/bspay/trades",
+              "alias": "bspay_trades"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shop": [
+    {
+      "id": "entity",
+      "name": "商品",
+      "children": [
+        {
+          "id": "entity.goodsphysical",
+          "name": "商品管理",
+          "sourcePath": "/shopadmin/entity/goodsphysical",
+          "alias": "goodsphysical"
+        },
+        {
+          "id": "entity.physicalupload",
+          "name": "商品导入",
+          "sourcePath": "/shopadmin/entity/physicalupload",
+          "alias": "physicalupload"
+        },
+        {
+          "id": "entity.goodsbrand",
+          "name": "商品品牌",
+          "sourcePath": "/shopadmin/entity/goodsbrand",
+          "alias": "goodsbrand"
+        },
+        {
+          "id": "entity.goodscategory",
+          "name": "店铺分类",
+          "sourcePath": "/shopadmin/entity/goodscategory",
+          "alias": "goodscategory"
+        },
+        {
+          "id": "entity.itemtags",
+          "name": "商品标签",
+          "sourcePath": "/shopadmin/entity/itemtags",
+          "alias": "itemtags"
+        },
+        {
+          "id": "entity.rate",
+          "name": "商品评价",
+          "sourcePath": "/shopadmin/entity/rate",
+          "alias": "rate"
+        },
+        {
+          "id": "entity.brandmaterial",
+          "name": "素材管理",
+          "sourcePath": "/shopadmin/entity/brandmaterial",
+          "alias": "brandmaterial"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "name": "交易",
+      "children": [
+        {
+          "id": "order.tradenormalorders",
+          "name": "全部订单",
+          "sourcePath": "/shopadmin/order/tradenormalorders",
+          "alias": "shoptradenormalorders"
+        },
+        {
+          "id": "order.tradepayment",
+          "name": "交易单",
+          "sourcePath": "/shopadmin/order/tradepayment",
+          "alias": "tradepayment"
+        },
+        {
+          "id": "order.aftersaleslist",
+          "name": "售后列表",
+          "sourcePath": "/shopadmin/order/aftersaleslist",
+          "alias": "aftersaleslist"
+        },
+        {
+          "id": "order.aftersalesrefundlist",
+          "name": "退款单",
+          "sourcePath": "/shopadmin/order/aftersalesrefundlist",
+          "alias": "aftersalesrefundlist"
+        },
+        {
+          "id": "order.shippingtemplates",
+          "name": "运费模板",
+          "sourcePath": "/shopadmin/order/shippingtemplates",
+          "alias": "shippingtemplates"
+        },
+        {
+          "id": "order.logistics",
+          "name": "配送管理",
+          "sourcePath": "/shopadmin/order/logistics",
+          "alias": "wl-logistics"
+        }
+      ]
+    },
+    {
+      "id": "member",
+      "name": "会员",
+      "children": [
+        {
+          "id": "member.member",
+          "name": "会员管理",
+          "children": [
+            {
+              "id": "member.member.2",
+              "name": "群发优惠券",
+              "sourcePath": "/shopadmin/member/member",
+              "alias": "member-send-coupons"
+            },
+            {
+              "id": "member.member.members-lists",
+              "name": "会员列表",
+              "sourcePath": "/shopadmin/member/member/members-lists",
+              "alias": "members-lists"
+            },
+            {
+              "id": "member.member.3",
+              "name": "会员导出",
+              "sourcePath": "/shopadmin/member/member",
+              "alias": "member-export"
+            },
+            {
+              "id": "member.member.4",
+              "name": "打标签",
+              "sourcePath": "/shopadmin/member/member",
+              "alias": "member-tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "store",
+      "name": "店铺",
+      "children": [
+        {
+          "id": "store.marketingdistributor",
+          "name": "店铺信息",
+          "sourcePath": "/shopadmin/store/marketingdistributor",
+          "alias": "marketingdistributor"
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "营销",
+      "children": [
+        {
+          "id": "marketing.coupon",
+          "name": "优惠券",
+          "children": [
+            {
+              "id": "marketing.coupon.membermarketing",
+              "name": "优惠券管理",
+              "sourcePath": "/shopadmin/marketing/coupon/membermarketing",
+              "alias": "membermarketing"
+            },
+            {
+              "id": "marketing.coupon.coupongive",
+              "name": "发券记录",
+              "sourcePath": "/shopadmin/marketing/coupon/coupongive",
+              "alias": "coupongive"
+            }
+          ]
+        },
+        {
+          "id": "marketing.marketingspluspricebuy",
+          "name": "加价购",
+          "sourcePath": "/shopadmin/marketing/Marketingspluspricebuy",
+          "alias": "marketingspluspricebuy"
+        },
+        {
+          "id": "marketing.marketingpackage",
+          "name": "组合购",
+          "sourcePath": "/shopadmin/marketing/marketingpackage",
+          "alias": "marketingpackage"
+        },
+        {
+          "id": "marketing.marketing.limitedtimesale",
+          "name": "限时优惠",
+          "sourcePath": "/shopadmin/marketing/marketing/limitedtimesale",
+          "alias": "limitedtimesale"
+        },
+        {
+          "id": "marketing.goodslimit",
+          "name": "商品限购",
+          "sourcePath": "/shopadmin/marketing/goodslimit",
+          "alias": "goodslimit"
+        },
+        {
+          "id": "marketing.marketingsfulldiscount",
+          "name": "满折",
+          "sourcePath": "/shopadmin/marketing/marketingsfulldiscount",
+          "alias": "marketingsfulldiscount"
+        },
+        {
+          "id": "marketing.marketingsfullminus",
+          "name": "满减",
+          "sourcePath": "/shopadmin/marketing/marketingsfullminus",
+          "alias": "marketingsfullminus"
+        },
+        {
+          "id": "marketing.marketingsfullgift",
+          "name": "满赠",
+          "sourcePath": "/shopadmin/marketing/marketingsfullgift",
+          "alias": "marketingsfullgift"
+        },
+        {
+          "id": "marketing.community",
+          "name": "社区团购",
+          "children": [
+            {
+              "id": "marketing.community.chief",
+              "name": "团长管理",
+              "sourcePath": "/shopadmin/marketing/community/chief",
+              "alias": "communitychief"
+            },
+            {
+              "id": "marketing.community.activity",
+              "name": "活动管理",
+              "sourcePath": "/shopadmin/marketing/community/activity",
+              "alias": "communityactivity"
+            },
+            {
+              "id": "marketing.community.order",
+              "name": "订单管理",
+              "sourcePath": "/shopadmin/marketing/community/order",
+              "alias": "communityorder"
+            },
+            {
+              "id": "marketing.community.communitygoods",
+              "name": "活动商品",
+              "sourcePath": "/shopadmin/marketing/community/communitygoods",
+              "alias": "communitygoods"
+            },
+            {
+              "id": "marketing.community.setting",
+              "name": "活动配置",
+              "sourcePath": "/shopadmin/marketing/community/setting",
+              "alias": "communitysetting"
+            },
+            {
+              "id": "marketing.community.achievement",
+              "name": "团长业绩",
+              "sourcePath": "/shopadmin/marketing/community/achievement",
+              "alias": "achievement"
+            },
+            {
+              "id": "marketing.community.withdraw",
+              "name": "提现申请",
+              "sourcePath": "/shopadmin/marketing/community/withdraw",
+              "alias": "withdraw"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "name": "报表",
+      "children": [
+        {
+          "id": "statistics.distributordata",
+          "name": "店铺统计",
+          "sourcePath": "/shopadmin/statistics/distributordata",
+          "alias": "distributordata"
+        },
+        {
+          "id": "statistics.financial.settlement",
+          "name": "结算",
+          "children": [
+            {
+              "id": "statistics.financial.settlement.summary",
+              "name": "结算汇总",
+              "sourcePath": "/shopadmin/statistics/financial/settlement/summary",
+              "alias": "summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "name": "应用",
+      "children": [
+        {
+          "id": "applications.bspay",
+          "name": "斗拱分账",
+          "children": [
+            {
+              "id": "applications.bspay.user",
+              "name": "用户进件",
+              "sourcePath": "/shopadmin/applications/bspay/user",
+              "alias": "user"
+            },
+            {
+              "id": "applications.bspay.trades",
+              "name": "分账明细",
+              "sourcePath": "/shopadmin/applications/bspay/trades",
+              "alias": "trades"
+            }
+          ]
+        },
+        {
+          "id": "applications.adapay",
+          "name": "Adapay分账",
+          "children": [
+            {
+              "id": "applications.adapay.adapay_member_entry",
+              "name": "进件",
+              "sourcePath": "/shopadmin/applications/adapay/adapay_member_entry",
+              "alias": "adapay_member_entry"
+            },
+            {
+              "id": "applications.adapay.adapay_trades",
+              "name": "分账",
+              "sourcePath": "/shopadmin/applications/adapay/adapay_trades",
+              "alias": "adapay_trades"
+            },
+            {
+              "id": "applications.adapay.adapay_cash",
+              "name": "提现",
+              "sourcePath": "/shopadmin/applications/adapay/adapay_cash",
+              "alias": "adapay_cash"
+            },
+            {
+              "id": "applications.adapay.adapay_member_info",
+              "name": "进件信息",
+              "sourcePath": "/shopadmin/applications/adapay/adapay_member_info",
+              "alias": "adapay_member_info"
+            }
+          ]
+        },
+        {
+          "id": "applications.ec",
+          "name": "企业购",
+          "children": [
+            {
+              "id": "applications.ec.company",
+              "name": "企业管理",
+              "sourcePath": "/shopadmin/applications/ec/company",
+              "alias": "company-admin"
+            },
+            {
+              "id": "applications.ec.store-home",
+              "name": "内购模版",
+              "sourcePath": "/shopadmin/applications/ec/store-home",
+              "alias": "enterprise-purchase-store-home"
+            },
+            {
+              "id": "applications.ec.employee",
+              "name": "员工管理",
+              "sourcePath": "/shopadmin/applications/ec/employee",
+              "alias": "employee-admin"
+            },
+            {
+              "id": "applications.ec.purchaseactivity",
+              "name": "活动管理",
+              "sourcePath": "/shopadmin/applications/ec/purchaseactivity",
+              "alias": "purchase-admin"
+            },
+            {
+              "id": "applications.ec.purchaseorder",
+              "name": "订单管理",
+              "sourcePath": "/shopadmin/applications/ec/purchaseorder",
+              "alias": "purchase-list"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopsetting",
+      "name": "设置",
+      "children": [
+        {
+          "id": "shopsetting.staff",
+          "name": "账号管理",
+          "children": [
+            {
+              "id": "shopsetting.staff.merchantstaff",
+              "name": "店铺管理员",
+              "sourcePath": "/shopadmin/shopsetting/staff/Merchantstaff",
+              "alias": "Merchant-staff"
+            },
+            {
+              "id": "shopsetting.staff.merchantstaffroles",
+              "name": "店铺角色",
+              "sourcePath": "/shopadmin/shopsetting/staff/Merchantstaffroles",
+              "alias": "platformstaffroles"
+            },
+            {
+              "id": "shopsetting.staff.selfdeliverystaff",
+              "name": "配送员",
+              "sourcePath": "/shopadmin/shopsetting/staff/selfdeliverystaff",
+              "alias": "shopadmin_shopsetting_staff_selfdeliverystaff"
+            }
+          ]
+        },
+        {
+          "id": "shopsetting.baseexport",
+          "name": "导出列表",
+          "sourcePath": "/shopadmin/shopsetting/baseexport",
+          "alias": "shop-baseexport"
+        },
+        {
+          "id": "shopsetting.datapass",
+          "name": "脱敏数据",
+          "children": [
+            {
+              "id": "shopsetting.datapass.apply",
+              "name": "权限申请",
+              "sourcePath": "/shopadmin/shopsetting/datapass/apply",
+              "alias": "applyDataPass"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

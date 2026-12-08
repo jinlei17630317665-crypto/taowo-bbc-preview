@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>韬沃 BBC 多商户商城系统</title>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/buyer.css">
+  <script type="module" src="src/pages/buyer.mjs"></script>
+  <script type="module" src="src/app/tooling.mjs"></script>
+</head>
+<body data-buyer="pc">
+  <div class="mall-utility"><div class="container mall-utility-inner">
+    <span>韬沃严选 · 平台自营与品牌旗舰店</span>
+    <div class="utility-links"><button type="button" class="text-action" data-action="account" data-member>登录 / 会员中心</button><button type="button" class="text-action" data-action="orders">我的订单</button><a href="tel:4006162108">服务热线 400-616-2108</a></div>
+  </div></div>
+  <header class="mall-header"><div class="container mall-header-inner">
+    <a class="mall-brand" href="store-pc.html" aria-label="韬沃 BBC 商城首页"><img src="assets/taowo_logo.png" alt="韬沃科技" width="260" height="60"><span class="mall-brand-tag">BBC 商城</span></a>
+    <form class="mall-search-wrap" data-search role="search" aria-label="搜索商城商品">
+      <div class="mall-search"><label class="visually-hidden" for="pc-search">商品、品牌或门店关键词</label><input id="pc-search" name="query" type="search" placeholder="搜索耳机、咖啡壶、植萃精华或门店名" maxlength="80"><button type="submit">搜索商品</button></div>
+      <ul class="buyer-suggestions" id="pc-suggestions" role="listbox" aria-label="搜索建议" data-search-suggestions hidden></ul>
+    </form>
+    <div class="header-actions">
+      <details class="buyer-switch"><summary class="btn">切换端口</summary><nav data-role-links aria-label="商城端口"></nav></details>
+      <button class="cart-pill" type="button" data-action="cart">购物车 / 拆单结算 <span class="cart-badge tabular" data-cart-count>0</span></button>
+    </div>
+  </div></header>
+  <main class="container" id="buyer-main">
+    <section class="hero-grid" aria-label="商城首页导航">
+      <aside class="card cat-panel"><div class="cat-panel-head">全品类导航</div><nav data-categories aria-label="商品分类"></nav></aside>
+      <div class="hero-banner">
+        <img src="assets/hero_retail.png" alt="韬沃严选全品类品质生活" fetchpriority="high">
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-content"><h1 data-appearance-title>自营严选与品牌旗舰店，<br>一站式跨店选购</h1><p data-appearance-notice>数码、家居、个护、食品一起挑选，按门店拆单结算，支持配送及到店自提。</p><div class="hero-cta"><a href="#buyer-catalog" class="btn btn-primary btn-lg">立即逛严选好物</a><button class="btn btn-lg" type="button" data-action="coupons">查看优惠券</button></div></div>
+      </div>
+      <aside class="card member-panel" aria-label="会员与优惠券"><div class="svip-box" data-member-card></div><div class="coupon-mini" data-coupon-mini></div></aside>
+    </section>
+    <section class="brand-promise-bar" aria-label="商城服务保障">
+      <div class="promise-item"><strong>平台自营 · 正品溯源</strong><span>严选直采与品牌授权旗舰店</span></div>
+      <div class="promise-item"><strong>跨店合单 · 智能拆单</strong><span>多门店一次下单，优惠精准分摊</span></div>
+      <div class="promise-item"><strong>到店自提 · 周边免邮</strong><span>支持快递配送与门店扫码核销</span></div>
+      <div class="promise-item"><strong>极速售后 · 透明开票</strong><span>7 天无忧退换与电子发票在线申请</span></div>
+    </section>
+    <section class="card promo-spotlight" data-promo-spotlight aria-label="限时特惠与组合促销"></section>
+    <section aria-labelledby="shop-strip-title"><div class="section-head"><div><h2 id="shop-strip-title">入驻品牌旗舰店与平台自营馆</h2><p>选择店铺查看在售商品</p></div><button type="button" class="btn btn-sm" data-action="shops">查看全部店铺</button></div><div class="shop-strip" data-shop-strip></div></section>
+    <section id="buyer-catalog" aria-label="商城商品"><div class="card catalog-toolbar"><div class="toolbar-pills" data-sort-bar aria-label="商品排序"></div><p class="buyer-count" data-result-count role="status"></p><div class="buyer-filter-bar" data-filter-bar></div></div><div class="product-grid" data-products></div></section>
+    <nav class="card buyer-market-nav" aria-label="商城专区" data-market-nav></nav>
+    <noscript><p>请启用 JavaScript 后继续浏览和购买商品。</p></noscript>
+  </main>
+  <footer class="mall-footer"><div class="container footer-inner"><span class="footer-brand"><img src="assets/taowo_logo.png" alt="韬沃科技" width="260" height="60">韬沃 BBC 多商户商城系统</span><span>© 2026 韬沃科技 · 沪ICP备17015232号-3 · 400-616-2108 · 上海市徐汇区桂平路555号</span></div></footer>
+</body>
+</html>

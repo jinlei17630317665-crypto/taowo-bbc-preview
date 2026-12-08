@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>移动商城｜韬沃 BBC 多商户商城系统</title>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/buyer.css">
+  <script type="module" src="src/pages/buyer.mjs"></script>
+  <script type="module" src="src/ui/buyer-viewport.mjs"></script>
+  <script type="module" src="src/app/tooling.mjs"></script>
+</head>
+<body data-buyer="h5">
+  <main class="stage-wrap">
+    <section class="phone-frame" aria-label="韬沃 BBC 移动商城">
+      <header class="h5-header">
+        <div class="h5-top-row">
+          <button type="button" class="h5-store-pill" data-action="shops"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-nearby>附近门店</span></button>
+          <button type="button" class="text-action h5-member" data-member data-action="account">登录 / 会员中心</button>
+          <details class="buyer-switch"><summary>切换端口</summary><nav data-role-links aria-label="商城端口"></nav></details>
+          <button type="button" class="text-action h5-expand-exit" data-action="expand">恢复窗口</button>
+        </div>
+        <form class="mall-search-wrap" data-search role="search" aria-label="搜索商城商品">
+          <div class="h5-search"><label class="visually-hidden" for="h5-search">商品、品牌或门店关键词</label><input id="h5-search" type="search" name="query" placeholder="搜降噪耳机、咖啡壶、植萃精华" maxlength="80"><button type="submit" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></button></div>
+          <ul class="buyer-suggestions" id="h5-suggestions" role="listbox" aria-label="搜索建议" data-search-suggestions hidden></ul>
+        </form>
+      </header>
+      <div class="h5-body" data-h5-body>
+        <div class="h5-hero"><img src="assets/hero_retail.png" alt="韬沃严选品质生活" fetchpriority="high"><div class="h5-hero-overlay"><h1 data-appearance-title>韬沃品质生活节 · 跨店选购</h1><span data-appearance-notice>平台自营与品牌旗舰店 · 到店自提</span></div></div>
+        <nav class="king-grid" data-quick-nav aria-label="商城快捷入口"></nav>
+        <div class="h5-coupon-bar" data-coupon-mini></div>
+        <div class="h5-flash-bar" data-h5-flash hidden></div>
+        <section id="buyer-catalog" aria-label="商城商品"><div class="h5-catalog-bar" data-mobile-catalog><p class="buyer-count" data-result-count role="status"></p><button type="button" class="text-action" data-action="clear">查看全部</button></div><div class="h5-grid" data-products></div></section>
+        <footer class="h5-site-footer"><img src="assets/taowo_logo.png" width="86" height="20" alt="韬沃科技"><span>© 2026 韬沃科技 · 沪ICP备17015232号-3 · 400-616-2108 · 上海市徐汇区桂平路555号</span></footer>
+        <noscript><p>请启用 JavaScript 后继续浏览和购买商品。</p></noscript>
+      </div>
+      <nav class="h5-tabbar" aria-label="移动商城导航">
+        <button class="h5-tab active" data-action="home" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>首页</span></button>
+        <button class="h5-tab" data-action="categories" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>分类</span></button>
+        <button class="h5-tab" data-action="cart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span>购物车 <span data-cart-count>0</span></span></button>
+        <button class="h5-tab" data-action="account" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>我的</span></button>
+      </nav>
+    </section>
+    <aside class="side-guide"><div class="card guide-card"><img src="assets/taowo_logo.png" alt="韬沃科技" width="113" height="26"><h2>韬沃 BBC 移动商城</h2><p>浏览附近门店，选购跨店商品，在会员中心查看订单与售后。</p><div class="buyer-guide-actions"><button type="button" class="btn btn-primary" data-action="expand">全屏移动视口</button><a href="store-pc.html" class="btn">打开 PC 商城</a></div></div><div class="card guide-card"><h2>常用服务</h2><nav class="buyer-guide-actions" aria-label="移动商城服务" data-market-nav></nav></div></aside>
+  </main>
+</body>
+</html>
