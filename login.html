@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+  <link rel="icon" type="image/png" href="assets/taowo_logo.png" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>登录｜韬沃 BBC 多商户商城系统</title>
@@ -256,7 +257,7 @@
       .quick-front-btns { width: 100%; }
       .quick-front-btns .btn { flex: 1 1 0; height: 36px; }
       .login-footer { padding: 4px 16px 56px; }
-      #account, #password, #roleSelect { font-size: 16px; }
+      #account, #password { font-size: 16px; }
     }
   </style>
 </head>
@@ -314,21 +315,12 @@
         </div>
         <div class="field">
           <label for="account">登录账号</label>
-          <input id="account" class="input" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="请输入管理员手机号/账号" aria-describedby="loginError" required />
+          <input id="account" class="input" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="请输入总管理员账号" aria-describedby="loginError" required />
         </div>
         <div class="field">
           <label for="password">登录密码</label>
           <input id="password" class="input" type="password" autocomplete="current-password" placeholder="请输入登录密码" aria-describedby="loginError" required />
         </div>
-        <div class="field" id="roleField">
-          <label for="roleSelect">平台岗位</label>
-          <select id="roleSelect" class="select">
-            <option value="admin">平台超级管理员</option>
-            <option value="ops">商品与订单运营专员</option>
-            <option value="finance">平台财务清分专员</option>
-          </select>
-        </div>
-
         <p id="loginError" role="alert" hidden></p>
         <button type="submit" class="btn btn-primary submit-btn">立即进入工作台 →</button>
       </form>
@@ -348,7 +340,7 @@
   </footer>
 
   <div class="toast" id="toast"></div>
-  <script type="module" src="src/app/login.mjs"></script>
-  <script type="module" src="src/app/tooling.mjs"></script>
+  <script type="module" src="src/app/login.mjs?v=bbc-accounts1"></script>
+  <script type="module" src="src/app/tooling.mjs?v=bbc-accounts1"></script>
 </body>
 </html>

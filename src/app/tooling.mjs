@@ -1,5 +1,5 @@
 import {getState,subscribe,reset,setFlags} from '../store/index.mjs';
-import {adminLoginLink,getActor,roleLinks,roleNames} from './session.mjs';
+import {adminLoginLink,getActor,roleLinks,roleNames} from './session.mjs?v=bbc-accounts1';
 
 const flags=[
   ['empty','空数据'],

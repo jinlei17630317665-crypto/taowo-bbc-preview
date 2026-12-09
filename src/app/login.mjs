@@ -1,4 +1,4 @@
-import {adminLoginDestination,adminRoleFor,authenticateAdmin,setActor,resolveLogin} from './session.mjs';
+import {adminLoginDestination,adminRoleFor,authenticateAdmin,setActor,resolveLogin} from './session.mjs?v=bbc-accounts1';
 import {getState} from '../store/index.mjs';
 
 const entries={
@@ -20,7 +20,6 @@ function select(next,focus=false) {
   error.hidden=true;
   find('loginTitle').textContent=entry.name+'登录';
   find('loginDesc').textContent=entry.description;
-  find('roleField').hidden=role!=='platform';
   find('shopField').hidden=role!=='shop';
   find('shopName').value='根据登录账号识别';
   tabs.forEach(tab=>{
@@ -51,7 +50,7 @@ form.oninput=event=>{
 };
 form.onsubmit=event=>{
   event.preventDefault();
-  const actor=authenticateAdmin(role,find('account').value,find('password').value,find('roleSelect').value);
+  const actor=authenticateAdmin(role,find('account').value,find('password').value);
   if(!actor){
     error.textContent='账号或密码不匹配，请核对后重试。';
     error.hidden=false;

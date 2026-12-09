@@ -1,8 +1,10 @@
 import {getState} from '../store/index.mjs';
 
-const sessionKey='taowo-bbc-preview-session-v1';
+const sessionKey='taowo-bbc-preview-session-v2';
 const adminRoles=['platform','merchant','shop'];
-const password='BbcPreview2026!';
+const password='taowo123';
+const buyerId='lin-jiacheng';
+const buyerAccount='10000000005';
 const authenticated=new WeakSet();
 export const roleLinks={
   platform:'admin.html?role=platform',merchant:'admin.html?role=merchant',
@@ -14,10 +16,10 @@ export const roleNames={
 };
 export const guest={role:'guest',id:'guest'};
 
-const accountAliases={
-  platform:['taowo.platform','10000000018'],
-  merchant:['taowo.merchant','10000000017'],
-  shop:['taowo.shop','10000000001']
+const adminAccounts={
+  platform:'taowo.platform',
+  merchant:'taowo.merchant',
+  shop:'taowo.shop'
 };
 function read() {
   try {return JSON.parse(globalThis.sessionStorage.getItem(sessionKey))||{};}
@@ -62,37 +64,21 @@ function merchantActor(merchantId,state=getState()) {
   return {role:'merchant',id:'merchant-'+merchant.id,merchantId:merchant.id,name:merchant.name};
 }
 export function resolveLogin(state,role,account) {
-  if(Object.hasOwn(accountAliases,role)&&accountAliases[role].includes(account)){
-    if(role==='shop')return shopActor('flagship',state);
-    if(role==='merchant')return merchantActor('huadong',state);
-    return {role:'platform',id:'platform-taowo',name:'平台运营'};
-  }
-  if(role==='merchant'){
-    const merchant=state.merchants.find(item=>item.account===account);
-    return merchant ? merchantActor(merchant.id,state) : null;
-  }
-  if(role==='shop'){
-    const shop=state.shops.find(item=>item.account===account);
-    if(shop)return shopActor(shop.id,state);
-    const staff=(state.staff??[]).find(item=>item.account===account&&enabled(item));
-    const owner=staff&&shopActor(staff.shopId,state);
-    if(owner)return {...owner,id:staff.id,name:staff.name,position:staff.role};
-  }
-  return null;
+  if(!Object.hasOwn(adminAccounts,role)||adminAccounts[role]!==account)return null;
+  if(role==='shop')return shopActor('flagship',state);
+  if(role==='merchant')return merchantActor('huadong',state);
+  return {role:'platform',id:'platform-taowo',name:'平台运营',position:'admin'};
 }
-export function authenticateAdmin(role,account,secret,position) {
+export function authenticateAdmin(role,account,secret) {
   if(secret!==password||!adminRoles.includes(role))return null;
   const actor=resolveLogin(getState(),role,String(account??'').trim());
   if(!actor)return null;
-  if(role==='platform')actor.position=['admin','ops','finance'].includes(position)?position:'admin';
   authenticated.add(actor);
   return Object.freeze(actor);
 }
 export function authenticateBuyer(account,secret) {
-  if(secret!==password)return null;
-  const value=String(account??'').trim();
-  if(!value)return null;
-  const record=getState().members.find(member=>enabled(member)&&(member.phone===value||member.id===value));
+  if(secret!==password||String(account??'').trim()!==buyerAccount)return null;
+  const record=getState().members.find(member=>member.id===buyerId&&enabled(member));
   if(!record)return null;
   const actor={role:'buyer',id:record.id,name:record.name};
   authenticated.add(actor);
@@ -102,19 +88,12 @@ export function getActor(role=adminRoleFor(globalThis.location?.search)) {
   const key=role==='guest'?'buyer':role;
   const saved=read()[key];
   if(key==='buyer'){
-    const member=saved?.role==='buyer'&&getState().members.find(item=>item.id===saved.id&&enabled(item));
+    const member=saved?.role==='buyer'&&saved.id===buyerId&&getState().members.find(item=>item.id===buyerId&&enabled(item));
     return member?{role:'buyer',id:member.id,name:member.name}:{...guest};
   }
   if(!saved||saved.role!==key||!adminRoles.includes(key))return null;
-  if(key==='shop'){
-    const state=getState();
-    const owner=shopActor(saved.shopId,state);
-    if(!owner||saved.id===owner.id)return owner;
-    const staff=state.staff?.find(item=>item.id===saved.id&&item.shopId===owner.shopId&&enabled(item));
-    return staff?{...owner,id:staff.id,name:staff.name,position:staff.role}:null;
-  }
-  if(key==='merchant')return merchantActor(saved.merchantId);
-  return saved.id==='platform-taowo'?saved:null;
+  const actor=resolveLogin(getState(),key,adminAccounts[key]);
+  return actor?.id===saved.id?actor:null;
 }
 export function setActor(actor) {
   if(!authenticated.has(actor))throw new Error('请先验证账号与密码。');

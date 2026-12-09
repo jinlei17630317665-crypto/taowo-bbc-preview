@@ -1,4 +1,4 @@
-import { authenticateBuyer, getActor, setActor, clearActor, roleLinks, roleNames } from '../app/session.mjs';
+import { authenticateBuyer, getActor, setActor, clearActor, roleLinks, roleNames } from '../app/session.mjs?v=bbc-accounts1';
 import { getState, subscribe, dispatch } from '../store/index.mjs';
 import { quote, visibleOrders, visibleInvoices, invoiceLimits, refundPreview } from '../domain/index.mjs';
 import { activeCoupons, activePromotions, buyerAppearance, describePromotion, effectiveVariant, shopPromotionsFor } from '../domain/operations.mjs';
@@ -147,7 +147,7 @@ function requireMember(resume, { enterpriseOnly = false } = {}) {
   const help = enterpriseOnly ? '请使用企业会员账号登录' : '登录后可领取优惠券、跨门店下单和查询订单。';
   show('login', '登录会员商城', `<form id="buyer-login" class="buyer-stack">
     <p class="buyer-help">${help}</p>
-    <label class="buyer-field">手机号 / 账号<input class="input" type="text" name="account" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="80" required></label>
+    <label class="buyer-field">会员账号<input class="input" type="text" name="account" inputmode="numeric" autocomplete="username" maxlength="11" required></label>
     <label class="buyer-field">登录密码<input class="input" type="password" name="password" autocomplete="current-password" maxlength="128" required></label>
   </form>`, '<button type="submit" form="buyer-login" class="btn btn-primary">登录</button>');
   node('#buyer-login [name=account]').focus();

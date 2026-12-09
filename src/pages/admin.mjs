@@ -1,5 +1,5 @@
 import { getState, subscribe, dispatch } from '../store/index.mjs';
-import { adminLoginLink, adminRoleFor, getActor, clearActor, roleLinks, roleNames } from '../app/session.mjs';
+import { adminLoginLink, adminRoleFor, getActor, clearActor, roleLinks, roleNames } from '../app/session.mjs?v=bbc-accounts1';
 import { settlement, visibleOrders, visibleProducts, visibleRefunds, visibleLedger, visibleConfigs } from '../domain/index.mjs';
 import { getRoute, menusByRole, routesFor } from '../seed/menus.mjs';
 import { badge, btn, card, cash, cell, fields, groupIcon, html, itemBtn, kpi, orderTable, section, table, timeline, when } from '../ui/admin-views.mjs';
